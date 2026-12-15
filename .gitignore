@@ -1,0 +1,13 @@
+# Environment variables (API keys)
+.env
+
+# Virtual environment
+venv/
+
+# Local SQLite database
+instance/
+*.db
+
+# Python cache files
+__pycache__/
+*.py[cod]
