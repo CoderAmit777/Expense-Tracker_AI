@@ -20,6 +20,7 @@ A Python CLI assistant powered by Google Gemini (`gemini-3.5-flash-lite`) with f
 
 > **Important Note on Registration & Account Actions:**  
 > The model/assistant **cannot** perform user registration, account deletion, or account updates. Before using the assistant features, start the server and register your account directly via the registration API endpoint (for example, sending a JSON request in **Postman**).
+> The backend already includes registration, login, add, update, show, delete, account deletion, and refresh token support, but the AI assistant can only access **add** and **show** to keep user data safe.
 > 
 
 
