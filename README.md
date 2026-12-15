@@ -16,6 +16,13 @@ A Python CLI assistant powered by Google Gemini (`gemini-3.5-flash-lite`) with f
 
 ---
 
+## Before Use
+
+> **Important Note on Registration & Account Actions:**  
+> The model/assistant **cannot** perform user registration, account deletion, or account updates. Before using the assistant features, start the server and register your account directly via the registration API endpoint (for example, sending a JSON request in **Postman**).
+> 
+
+
 ### PDF Input & RAG Lookup (`Ai.py`)
 
 This line expects the PDF filename (such as `creaty.pdf`) to exist in the folder—if the file does not exist, it will raise an error:
